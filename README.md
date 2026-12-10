@@ -4,7 +4,7 @@ Source code for **Zero Hybrid Synthesizer**, a Rack Extension for Reason by [Bla
 
 > Zero is a modern FM synthesizer with six operators and an algorithm matrix, plus additive, subtractive and ring modulation.
 >
-> (From the Blamsoft product description (knowledge base).)
+> (From the Blamsoft product description.)
 
 - Product ID: `com.blamsoft.Zero` (from `Zero/RackExtension/info.lua`)
 - Version string in `info.lua`: `1.4.0d2`
